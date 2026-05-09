@@ -1,0 +1,92 @@
+[
+  {
+    "id": "1777982668015-zp46f2iz",
+    "createdAt": "2026-05-05T12:04:28.015Z",
+    "durationMs": 18628,
+    "prompt": "vysvetli mi následujúcu funkciu",
+    "answer": "Ahoj! Chád by som ti rád vysvetlil funkciu, ale v tvojej správe mi chýba kód. \n\nProsím, zdieľaj:\n- **Zdrojový kód** (TypeScript/TSX funkciu, ktorú chceš pochopiť)\n- alebo **diagram JSON/obrázok** ak máte diagram aktivity\n\nKeď mi poskytneš kód, budem ti vedieť:\n- ✅ Vysvetliť, čo funkcia robí\n- ✅ Popísať tok logiky\n- ✅ V prípade potreby vytvoriť diagram aktivity\n- ✅ Pomôcť s refaktoringom alebo optimalizáciou\n\nČakám na tvoj kód! 😊",
+    "answerLength": 433,
+    "status": "success",
+    "toolCallUsed": false,
+    "toolCalls": [],
+    "model": {
+      "available": true,
+      "id": "auto",
+      "family": "claude-haiku-4.5",
+      "name": "Auto",
+      "vendor": "copilot",
+      "version": "claude-haiku-4.5",
+      "maxInputTokens": 127805
+    },
+    "contextReceived": {
+      "codeContextKind": "none",
+      "codeLength": 0,
+      "diagramJsonLength": 0,
+      "diagramMermaidLength": 0,
+      "hasDiagramImagePart": false,
+      "toolResults": []
+    }
+  },
+  {
+    "id": "1777982708427-m2kdyyhi",
+    "createdAt": "2026-05-05T12:05:08.427Z",
+    "durationMs": 26545,
+    "prompt": "vysvetli mi následujúcu funkciu",
+    "answer": "Ospravedlňujem sa, ale priložený obrázok je príliš nejasný na analýzu. Nemôžem rozčítať detaily diagramu alebo kódu.\n\nAby som Ti mohol pomôcť, potrebujem:\n\n1. **Jasnejší obrázok** diagramu, alebo\n2. **Priamy zdrojový kód** funkcie, ktorú chceš vysvetliť (TypeScript/TSX kód ako text)\n\nProsím, zdieľaj buď:\n- Lepšiu verziu diagramu, alebo\n- Samotnú funkciu ako textový kód\n\nPotom Ti s radosťou vysvetlím, ako funguje! 🙂",
+    "answerLength": 419,
+    "status": "success",
+    "toolCallUsed": false,
+    "toolCalls": [],
+    "model": {
+      "available": true,
+      "id": "auto",
+      "family": "claude-haiku-4.5",
+      "name": "Auto",
+      "vendor": "copilot",
+      "version": "claude-haiku-4.5",
+      "maxInputTokens": 127805
+    },
+    "contextReceived": {
+      "codeContextKind": "none",
+      "codeLength": 0,
+      "diagramJsonLength": 0,
+      "diagramMermaidLength": 0,
+      "diagramImage": "attached",
+      "hasDiagramImagePart": true,
+      "diagramImageMimeType": "image/png",
+      "diagramImageDataLength": 271655,
+      "toolResults": []
+    }
+  },
+  {
+    "id": "1777984108859-1328r4vv",
+    "createdAt": "2026-05-05T12:28:28.859Z",
+    "durationMs": 36071,
+    "prompt": "vysvetli mi následujúcu funkciu",
+    "answer": "Ľutujem, ale priložený obrázok je príliš nízkeho rozlíšenia a neobsahuje čitateľný kód ani diagram. Obrázok vyzerá ako roztrojený alebo nekompletne načítaný.\n\n**Aby som ti pomohol, potrebujem:**\n\n1. **Kód funkcie** - Skopíruj direktne text funkcie, ktorú chcete vysvetliť\n2. **Alebo diagram JSON** - Ak máš diagram v JSON formáte\n3. **Alebo lepší obrázok** - Snímka s lepším rozlíšením\n\nProsím, zdieľaj kód v textovej forme a s radosťou ti ho vysvetlím! 😊",
+    "answerLength": 456,
+    "status": "success",
+    "toolCallUsed": false,
+    "toolCalls": [],
+    "model": {
+      "available": true,
+      "id": "auto",
+      "family": "claude-haiku-4.5",
+      "name": "Auto",
+      "vendor": "copilot",
+      "version": "claude-haiku-4.5",
+      "maxInputTokens": 127805
+    },
+    "contextReceived": {
+      "codeContextKind": "none",
+      "codeLength": 0,
+      "diagramJsonLength": 0,
+      "diagramMermaidLength": 0,
+      "diagramImage": "attached",
+      "hasDiagramImagePart": true,
+      "diagramImageMimeType": "image/png",
+      "diagramImageDataLength": 419043,
+      "toolResults": []
+    }
+  }
+]
